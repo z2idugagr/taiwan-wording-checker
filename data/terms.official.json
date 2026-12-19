@@ -1,0 +1,371 @@
+[
+  {
+    "source_term": "登錄",
+    "taiwan_term": "登入",
+    "category": "軟體介面",
+    "context": "帳號登入動作",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "在線",
+    "taiwan_term": "線上",
+    "category": "網路服務",
+    "context": "連線狀態",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "聯機",
+    "taiwan_term": "連線",
+    "category": "遊戲",
+    "context": "多人連線遊玩",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "皮膚",
+    "taiwan_term": "造型",
+    "category": "遊戲",
+    "context": "角色外觀（skin）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "扭蛋",
+    "taiwan_term": "轉蛋",
+    "category": "遊戲／電商",
+    "context": "抽選機制",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "大促",
+    "taiwan_term": "促銷活動",
+    "category": "電商",
+    "context": "大型促銷活動",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "充值",
+    "taiwan_term": "儲值",
+    "category": "遊戲／支付",
+    "context": "帳戶加值",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "概率",
+    "taiwan_term": "機率",
+    "category": "遊戲",
+    "context": "機率標示",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "設置",
+    "taiwan_term": "設定",
+    "category": "軟體介面",
+    "context": "功能設定",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "激活碼",
+    "taiwan_term": "序號",
+    "category": "軟體／遊戲",
+    "context": "產品啟用碼",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "郵箱",
+    "taiwan_term": "信箱",
+    "category": "日常／軟體",
+    "context": "電子郵件信箱",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "手柄",
+    "taiwan_term": "手把",
+    "category": "遊戲硬體",
+    "context": "遊戲控制器",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "視頻",
+    "taiwan_term": "影片",
+    "category": "媒體",
+    "context": "影音內容",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "服務器",
+    "taiwan_term": "伺服器",
+    "category": "IT",
+    "context": "主機",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "性價比",
+    "taiwan_term": "CP 值",
+    "category": "行銷",
+    "context": "價格效能比",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "關注公眾號",
+    "taiwan_term": "追蹤官方帳號",
+    "category": "社群",
+    "context": "品牌官方帳號追蹤",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-11-27"
+  },
+  {
+    "source_term": "多人聯機",
+    "taiwan_term": "多人連線",
+    "category": "遊戲",
+    "context": "多人連線模式",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-11-27"
+  },
+  {
+    "source_term": "覆蓋存檔",
+    "taiwan_term": "覆寫存檔",
+    "category": "遊戲介面",
+    "context": "存檔覆蓋按鈕",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-11-27"
+  },
+  {
+    "source_term": "數據",
+    "taiwan_term": "資料",
+    "category": "IT／一般",
+    "context": "資料指稱",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-11-27"
+  },
+  {
+    "source_term": "軟件",
+    "taiwan_term": "軟體",
+    "category": "IT",
+    "context": "軟體通稱",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "網絡",
+    "taiwan_term": "網路",
+    "category": "IT",
+    "context": "網路通稱",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "菠蘿",
+    "taiwan_term": "鳳梨",
+    "category": "日常／飲食",
+    "context": "水果名稱（教育部重編國語辭典「鳳梨」）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "source_term": "智能",
+    "taiwan_term": "智慧",
+    "category": "軟體／行銷",
+    "context": "智慧型功能指稱（如智慧電視）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-11-25"
+  },
+  {
+    "source_term": "打印",
+    "taiwan_term": "列印",
+    "category": "軟體介面",
+    "context": "文件輸出動作",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-11-25"
+  },
+  {
+    "source_term": "信息",
+    "taiwan_term": "資訊",
+    "category": "IT／一般",
+    "context": "資訊指稱",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-11-25"
+  },
+  {
+    "source_term": "土豆",
+    "taiwan_term": "馬鈴薯",
+    "category": "日常／飲食",
+    "context": "馬鈴薯名稱（教育部辭典；checker 詞庫）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-11-25"
+  },
+  {
+    "source_term": "nerf（遊戲削弱）",
+    "taiwan_term": "削弱",
+    "category": "遊戲",
+    "context": "遊戲平衡調整、削弱角色／武器／技能（詞源：Ultima Online 1997，Nerf 泡棉玩具）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-03"
+  },
+  {
+    "source_term": "tank（隊伍角色）",
+    "taiwan_term": "坦",
+    "category": "遊戲",
+    "context": "隊伍扛傷角色（非水箱／坦克車）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-03"
+  },
+  {
+    "source_term": "DPS（隊伍角色）",
+    "taiwan_term": "輸出",
+    "category": "遊戲",
+    "context": "隊伍輸出角色（非每秒傷害數值本身）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-03"
+  },
+  {
+    "source_term": "屏幕",
+    "taiwan_term": "螢幕",
+    "category": "IT／日常",
+    "context": "screen 台灣說「螢幕」",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-03"
+  },
+  {
+    "source_term": "方便面",
+    "taiwan_term": "泡麵",
+    "category": "日常／飲食",
+    "context": "即食麵稱呼",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "盒飯",
+    "taiwan_term": "便當",
+    "category": "日常／飲食",
+    "context": "盒裝飯食稱呼",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "出租車",
+    "taiwan_term": "計程車",
+    "category": "交通",
+    "context": "計程車稱呼",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "地鐵",
+    "taiwan_term": "捷運",
+    "category": "交通",
+    "context": "城市軌道運輸稱呼",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "包郵",
+    "taiwan_term": "免運",
+    "category": "電商",
+    "context": "購物免運費標示",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "滿千包郵",
+    "taiwan_term": "滿千免運",
+    "category": "電商",
+    "context": "滿額免運促銷標示",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "菜單",
+    "taiwan_term": "選單",
+    "category": "軟體介面",
+    "context": "軟體介面選單（餐廳情境「菜單」正確，不適用）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "質量",
+    "taiwan_term": "品質",
+    "category": "其他",
+    "context": "產品品質指稱（物理量 mass 情境不適用）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "賬戶",
+    "taiwan_term": "帳戶",
+    "category": "支付／金融",
+    "context": "帳戶指稱（簡體字形）",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "酸奶",
+    "taiwan_term": "優酪乳",
+    "category": "日常／飲食",
+    "context": "發酵乳品稱呼",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "鼠標",
+    "taiwan_term": "滑鼠",
+    "category": "IT",
+    "context": "電腦指標裝置稱呼",
+    "exceptions": [],
+    "source_ref": "official termbase",
+    "verified_on": "2026-12-05"
+  }
+]

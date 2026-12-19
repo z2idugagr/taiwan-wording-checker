@@ -1,0 +1,32 @@
+# Taiwan Wording Checker
+
+Catch mainland wording in Taiwan Chinese copy, with a small open checker and a sourced term list.
+
+Online version: https://locrank.com/checker/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
+
+Free checklist: https://zidug.gumroad.com/l/taiwan-wording-checklist-free
+
+## Quick start
+
+```js
+import { check } from "./src/index.js";
+console.log(check("這個軟件在服務器上播放視頻"));
+```
+
+Output includes hits with Taiwan suggestions, a fixed draft, and a simple reproducible score.
+
+## Limits
+
+Finite term list. Context judgment is limited. This tool does not replace native review and does not guarantee zero errors. Examples: 菜單 is correct in restaurant context, 質量 can mean physical mass, 皮膚 is correct in beauty context. Review every hit in context.
+
+## Data
+
+data/terms.official.json contains 41 official terms with category, context, and verification date. Pending terms are not published.
+
+## License
+
+Code: Apache-2.0. Term data: CC BY 4.0, attribution to LocRank with a link to this repository. LocRank name and logo are not licensed.
+
+## 繁體中文
+
+檢查台灣中文文案中的大陸用詞，附來源詞庫。線上版見上方連結。詞庫有限，情境判斷有限，不取代母語審校，請逐項依情境確認。

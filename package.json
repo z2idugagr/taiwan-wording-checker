@@ -1,0 +1,10 @@
+{
+  "name": "taiwan-wording-checker",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node tests/checker.test.js"
+  },
+  "license": "Apache-2.0"
+}

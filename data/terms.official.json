@@ -234,7 +234,7 @@
     "verified_on": "2026-11-25"
   },
   {
-    "source_term": "nerf（遊戲削弱）",
+    "source_term": "nerf",
     "taiwan_term": "削弱",
     "category": "遊戲",
     "context": "遊戲平衡調整、削弱角色／武器／技能（詞源：Ultima Online 1997，Nerf 泡棉玩具）",
@@ -243,7 +243,7 @@
     "verified_on": "2026-12-03"
   },
   {
-    "source_term": "tank（隊伍角色）",
+    "source_term": "tank",
     "taiwan_term": "坦",
     "category": "遊戲",
     "context": "隊伍扛傷角色（非水箱／坦克車）",
@@ -252,7 +252,7 @@
     "verified_on": "2026-12-03"
   },
   {
-    "source_term": "DPS（隊伍角色）",
+    "source_term": "DPS",
     "taiwan_term": "輸出",
     "category": "遊戲",
     "context": "隊伍輸出角色（非每秒傷害數值本身）",
@@ -367,5 +367,41 @@
     "exceptions": [],
     "source_ref": "official termbase",
     "verified_on": "2026-12-05"
+  },
+  {
+    "source_term": "搜索",
+    "taiwan_term": "搜尋",
+    "category": "軟體介面",
+    "context": "audit 2026-12-20",
+    "exceptions": [],
+    "source_ref": "ChatGPT audit 2026-12-20",
+    "verified_on": "2026-12-20"
+  },
+  {
+    "source_term": "默認",
+    "taiwan_term": "預設",
+    "category": "軟體介面",
+    "context": "audit 2026-12-20",
+    "exceptions": [],
+    "source_ref": "ChatGPT audit 2026-12-20",
+    "verified_on": "2026-12-20"
+  },
+  {
+    "source_term": "短信",
+    "taiwan_term": "簡訊",
+    "category": "通訊",
+    "context": "audit 2026-12-20",
+    "exceptions": [],
+    "source_ref": "ChatGPT audit 2026-12-20",
+    "verified_on": "2026-12-20"
+  },
+  {
+    "source_term": "用戶",
+    "taiwan_term": "使用者",
+    "category": "軟體／服務",
+    "context": "audit 2026-12-20",
+    "exceptions": [],
+    "source_ref": "ChatGPT audit 2026-12-20",
+    "verified_on": "2026-12-20"
   }
 ]

@@ -22,13 +22,39 @@ node src/cli.js "這個軟件在服務器上播放視頻"
 echo "登錄網絡" | node src/cli.js --json
 ```
 
+## LocRank Quality Score (lqs-v1)
+
+Score = max(0, 100 - S1*10 - S2*4 - S3*1). S1 covers money, account, legal and security wording; S2 covers confirmed non-Taiwan terms; context hints never deduct. Bands: A 95-100, B 85-94, C 70-84, D 50-69, E 0-49. Same text, same termbase version, same score, locally and in the cloud API. Methodology and history: https://locrank.com/quality-score/
+
+## GitHub Action
+
+Gate pull requests on Taiwan wording quality. Runs on your runner; no text leaves it.
+
+```yaml
+- uses: actions/checkout@v4
+- uses: z2idugagr/taiwan-wording-checker@main
+  with:
+    files: "README.md docs/zh-tw.md"
+    min-score: "85"
+```
+
+## Badge and embed
+
+Issue a verifiable badge from a real API check (score, band, termbase version, date, 90-day expiry; raw text is never stored): `POST https://locrank-checker-api.z2idugagr.workers.dev/v1/badge` with `{"text": "..."}`. Scores cannot be bought. Rules: https://locrank.com/quality-score/
+
+Embed the free checker on any site:
+
+```html
+<iframe src="https://locrank.com/embed/checker/" width="100%" height="420" style="border:0" title="LocRank Taiwan wording checker" loading="lazy"></iframe>
+```
+
 ## Limits
 
 Finite term list. Context judgment is limited. This tool does not replace native review and does not guarantee zero errors. Examples: 菜單 is correct in restaurant context, 質量 can mean physical mass, 皮膚 is correct in beauty context. Review every hit in context.
 
 ## Data
 
-data/terms.official.json contains 41 official terms with category, context, and verification date. Pending terms are not published.
+data/terms.official.json contains 45 official terms (termbase 1.2-draft, same list as the cloud API) with category, context, and verification date. Pending terms are not published.
 
 ## License
 

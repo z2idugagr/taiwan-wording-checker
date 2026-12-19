@@ -1,0 +1,20 @@
+name: "LocRank Taiwan Wording Check"
+description: "Fail CI when Taiwan Traditional Chinese copy drops below a LocRank Quality Score (lqs-v1) threshold. Runs locally, no text leaves the runner."
+author: "LocRank"
+branding:
+  icon: "check-circle"
+  color: "teal"
+inputs:
+  files:
+    description: "Space-separated files to check (for example: README.md docs/zh-tw.md)"
+    required: true
+  min-score:
+    description: "Minimum LocRank Quality Score (0-100) for every file"
+    required: false
+    default: "85"
+runs:
+  using: "composite"
+  steps:
+    - name: Run Taiwan wording check
+      shell: bash
+      run: node "$GITHUB_ACTION_PATH/src/cli.js" --min-score "${{ inputs.min-score }}" --files ${{ inputs.files }}

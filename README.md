@@ -15,6 +15,13 @@ console.log(check("這個軟件在服務器上播放視頻"));
 
 Output includes hits with Taiwan suggestions, a fixed draft, and a simple reproducible score.
 
+Command line, from a clone of this repository:
+
+```bash
+node src/cli.js "這個軟件在服務器上播放視頻"
+echo "登錄網絡" | node src/cli.js --json
+```
+
 ## Limits
 
 Finite term list. Context judgment is limited. This tool does not replace native review and does not guarantee zero errors. Examples: 菜單 is correct in restaurant context, 質量 can mean physical mass, 皮膚 is correct in beauty context. Review every hit in context.

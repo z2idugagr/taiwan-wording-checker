@@ -1,10 +1,48 @@
 {
-  "name": "taiwan-wording-checker",
-  "version": "0.1.0",
-  "type": "module",
+  "bin": {
+    "taiwan-wording-checker": "src/cli.js"
+  },
+  "bugs": {
+    "url": "https://github.com/z2idugagr/taiwan-wording-checker/issues"
+  },
+  "description": "Catch mainland wording in Taiwan Chinese copy, with a small open checker and a sourced term list.",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./terms": "./data/terms.official.json"
+  },
+  "files": [
+    "src",
+    "data",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "LICENSE-DATA.md",
+    "NOTICE",
+    "CHANGELOG.md"
+  ],
+  "homepage": "https://locrank.com/checker/?utm_source=github&utm_medium=package&utm_campaign=taiwan-wording-checker",
+  "keywords": [
+    "taiwan",
+    "traditional-chinese",
+    "localization",
+    "l10n",
+    "terminology",
+    "zh-tw",
+    "checker"
+  ],
+  "license": "Apache-2.0",
   "main": "src/index.js",
+  "name": "taiwan-wording-checker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/z2idugagr/taiwan-wording-checker.git"
+  },
   "scripts": {
     "test": "node tests/checker.test.js"
   },
-  "license": "Apache-2.0"
+  "type": "module",
+  "version": "0.1.0"
 }

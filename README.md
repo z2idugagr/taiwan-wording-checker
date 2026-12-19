@@ -2,7 +2,7 @@
 
 Catch mainland wording in Taiwan Chinese copy, with a small open checker and a sourced term list.
 
-Online version: https://locrank.com/checker/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
+Online version: https://locrank.com/en/checker/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
 
 Free checklist: https://zidug.gumroad.com/l/taiwan-wording-checklist-free
 

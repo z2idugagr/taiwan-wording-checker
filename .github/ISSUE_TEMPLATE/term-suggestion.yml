@@ -1,0 +1,33 @@
+name: Term suggestion
+description: Suggest a mainland term and its Taiwan equivalent for the official termbase
+title: "[term] "
+labels: ["term-suggestion"]
+body:
+  - type: input
+    id: source-term
+    attributes:
+      label: Mainland / non-Taiwan term
+      placeholder: e.g. 軟件
+    validations:
+      required: true
+  - type: input
+    id: taiwan-term
+    attributes:
+      label: Taiwan equivalent
+      placeholder: e.g. 軟體
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and exceptions
+      description: When is the term wrong in Taiwan copy, and when is it correct? Synthetic examples only — never paste client text.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A public source showing Taiwan usage (dictionary, official site, major Taiwan publication).
+    validations:
+      required: true

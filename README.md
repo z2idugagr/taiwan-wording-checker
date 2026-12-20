@@ -8,7 +8,7 @@ Free checklist: https://zidug.gumroad.com/l/taiwan-wording-checklist-free
 
 More free tools (quiz, converter, subtitle and game UI checks): https://locrank.com/test-center/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
 
-Free API (single and batch checks, no sign-up or key for the free tier): https://locrank.com/api/
+Free API (single and batch checks, no sign-up or key for the free tier): https://locrank.com/api/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
 
 Support this open tool: https://ko-fi.com/locrank
 
@@ -51,7 +51,7 @@ Issue a verifiable badge from a real API check (score, band, termbase version, d
 Embed the free checker on any site:
 
 ```html
-<iframe src="https://locrank.com/embed/checker/" width="100%" height="420" style="border:0" title="LocRank Taiwan wording checker" loading="lazy"></iframe>
+<iframe src="https://locrank.com/embed/checker/?ref=github-readme" width="100%" height="420" style="border:0" title="LocRank Taiwan wording checker" loading="lazy"></iframe>
 ```
 
 ## Limits

@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try the free online checker first
+    url: https://locrank.com/en/checker/?utm_source=github&utm_medium=issue-template&utm_campaign=taiwan-wording-checker
+    about: Check Taiwan wording in your browser — free, full detail, no sign-up or email required.
+  - name: Free checker API documentation
+    url: https://locrank.com/api/?utm_source=github&utm_medium=issue-template&utm_campaign=taiwan-wording-checker
+    about: Integrate the same 45-term official Taiwan wording check into your own tools or CI.
+  - name: Taiwan wording test center
+    url: https://locrank.com/test-center/?utm_source=github&utm_medium=issue-template&utm_campaign=taiwan-wording-checker
+    about: Quiz, converter, subtitle and game UI checks in one place.

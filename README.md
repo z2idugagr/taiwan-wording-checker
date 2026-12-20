@@ -6,7 +6,11 @@ Online version: https://locrank.com/en/checker/?utm_source=github&utm_medium=rea
 
 Free checklist: https://zidug.gumroad.com/l/taiwan-wording-checklist-free
 
-More free tools (quiz, converter, subtitle and game UI checks): https://locrank.com/test-center/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
+Batch subtitle converter (Simplified to Taiwan Traditional terms, SRT/VTT/ASS, runs locally): https://locrank.com/converter/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
+
+Free subtitle QA (overlap, CPS, line length, gaps, CSV report, files never uploaded): https://hankloc.com/try/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
+
+More free tools (quiz, subtitle and game UI checks): https://locrank.com/test-center/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
 
 Free API (single and batch checks, no sign-up or key for the free tier): https://locrank.com/api/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
 

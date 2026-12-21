@@ -4,6 +4,8 @@ Catch mainland wording in Taiwan Chinese copy, with a small open checker and a s
 
 Online version: https://locrank.com/en/checker/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker
 
+Capafy edition (41-term list, runs locally, no network, no credentials, US$9.99 one time): https://capafy.ai/zh/agent/taiwan-wording-checker/6621124505
+
 Free checklist: https://zidug.gumroad.com/l/taiwan-wording-checklist-free
 
 Batch subtitle converter (Simplified to Taiwan Traditional terms, SRT/VTT/ASS, runs locally): https://locrank.com/converter/?utm_source=github&utm_medium=readme&utm_campaign=taiwan-wording-checker

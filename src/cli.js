@@ -12,7 +12,7 @@ if (args.includes("--help") || args.includes("-h")) {
 const json = args.includes("--json");
 let minScore = null;
 const msIdx = args.indexOf("--min-score");
-if (msIdx !== -1) { minScore = Number(args[msIdx + 1]); if (!Number.isFinite(minScore)) { console.error("--min-score needs a number"); process.exit(2); } }
+if (msIdx !== -1) { const raw = args[msIdx + 1]; minScore = Number(raw); if (!raw || !/^(?:100|[0-9]{1,2})$/.test(raw)) { console.error("--min-score needs an integer from 0 to 100"); process.exit(2); } }
 const filesIdx = args.indexOf("--files");
 let inputs = [];
 if (filesIdx !== -1) {

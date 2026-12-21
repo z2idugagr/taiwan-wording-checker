@@ -68,6 +68,12 @@ Finite term list. Context judgment is limited. This tool does not replace native
 
 data/terms.official.json contains 45 official terms (termbase 1.2-draft, same list as the cloud API) with category, context, and verification date. Pending terms are not published.
 
+## Reliability and contribution
+
+Run `npm test` from a clone using Node 20 or newer. The composite Action accepts up to 100 whitespace-separated literal relative files (no spaces or shell special characters in filenames) and an integer threshold from 0 to 100. It rejects files outside the checkout. It reports scores without printing inspected text.
+
+The term list has known source citation gaps: see [source evidence](SOURCE-EVIDENCE.md). See the [six-month roadmap](ROADMAP.md) and [release checklist](RELEASE-CHECKLIST.md).
+
 ## License
 
 Code: Apache-2.0. Term data: CC BY 4.0, attribution to LocRank with a link to this repository. LocRank name and logo are not licensed.

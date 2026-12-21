@@ -41,7 +41,7 @@
     "url": "git+https://github.com/z2idugagr/taiwan-wording-checker.git"
   },
   "scripts": {
-    "test": "node tests/checker.test.js"
+    "test": "node tests/checker.test.js && node --test tests/entrypoints.test.js"
   },
   "type": "module",
   "version": "0.1.0"
